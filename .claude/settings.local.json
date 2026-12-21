@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python -c \"import langchain; print\\(langchain.__version__\\)\")",
+      "Bash(.venv/Scripts/python -c \"from langchain.agents.agent import AgentExecutor; print\\('agent path ok'\\)\")",
+      "Bash(.venv/Scripts/python -c \"import langgraph; print\\(langgraph.__version__\\)\")",
+      "Bash(.venv/Scripts/python -c \"from langgraph.prebuilt import create_react_agent; print\\('langgraph ok'\\)\")",
+      "Read(//c/Users/ander/AppData/Local/Temp/claude/C--Users-ander-python-agente-pessoal-kanban-python/b5a8ec00-05a8-403e-ae5a-d85b20cc467b/tasks/**)",
+      "Bash(.venv/Scripts/python -c \"from langchain_core.tools import StructuredTool; print\\('ok'\\)\")",
+      "Bash(.venv/Scripts/python -c \"from langchain_core.tools import tool; print\\('tool ok'\\)\")",
+      "Bash(import sys:*)",
+      "Bash(.venv/Scripts/python -c ':*)",
+      "Bash(.venv/Scripts/python:*)"
+    ]
+  }
+}
